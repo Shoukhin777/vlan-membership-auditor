@@ -1,0 +1,28 @@
+# VLAN Membership Auditor
+
+> Find inconsistent VLAN tagging, native VLAN and PVID declarations before applying switch configurations.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Declared VLANs and access/trunk port membership inventory
+- Outputs: VLAN consistency findings
+- Example: `python tool.py inventory.json`
+- Limitations: Simplified offline model, not a vendor-specific switch validator.
+- Topics: network-audit, networking, python, switching, vlan, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.

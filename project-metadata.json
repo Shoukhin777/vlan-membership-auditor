@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "vlan-membership-auditor",
+  "title": "VLAN Membership Auditor",
+  "summary": "Find inconsistent VLAN tagging, native VLAN and PVID declarations before applying switch configurations.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py inventory.json",
+    "inputs": "Declared VLANs and access/trunk port membership inventory",
+    "outputs": "VLAN consistency findings",
+    "documentation": "README.md",
+    "limitations": "Simplified offline model, not a vendor-specific switch validator."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "network-audit",
+    "networking",
+    "python",
+    "switching",
+    "vlan",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#NetworkAudit",
+    "#Networking",
+    "#Python",
+    "#Switching",
+    "#Vlan",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Find inconsistent VLAN tagging, native VLAN and PVID declarations before applying switch configurations. Inputs: Declared VLANs and access/trunk port membership inventory. Outputs: VLAN consistency findings. Limits: Simplified offline model, not a vendor-specific switch validator.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

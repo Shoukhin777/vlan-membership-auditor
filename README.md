@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Find inconsistent VLAN tagging, native VLAN and PVID declarations before applying switch configurations.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Declared VLANs and access/trunk port membership inventory |
+| Output | VLAN consistency findings |
+| Limits | Simplified offline model, not a vendor-specific switch validator. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py inventory.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#NetworkAudit #Networking #Python #Switching #Vlan #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Audit switch VLAN membership inventories for native VLAN, tagging and access-port inconsistencies.
 
 ## Usage (Python 3.10+)
